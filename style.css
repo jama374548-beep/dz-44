@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+
+.users-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.user-card {
+    width: 250px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.2);
+}
+
+.user-name {
+    font-size: 22px;
+    color: #2c3e50;
+}
+
+.user-age,
+.user-email,
+.user-phone {
+    margin: 8px 0;
+    font-size: 16px;
+}
